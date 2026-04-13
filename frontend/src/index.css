@@ -1,0 +1,42 @@
+/* Reset */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* Body */
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+
+/* Inputs */
+
+input {
+    width: 100%;
+    padding: 8px;
+    margin: 8px 0;
+}
+
+
+/* Buttons */
+
+button {
+    padding: 10px;
+    border: none;
+    cursor: pointer;
+}
+
+
+/* Links */
+
+a {
+    color: blue;
+    text-decoration: none;
+}
